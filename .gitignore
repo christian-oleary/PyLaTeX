@@ -1,4 +1,6 @@
+# Byte-compiled / optimized / DLL files
 *.py[cod]
+*$py.class
 
 # C extensions
 *.so
@@ -8,28 +10,43 @@
 *.egg-info
 dist
 build
+.eggs
 eggs
 parts
 bin
 var
+pip-wheel-metadata
 sdist
+share/python-wheels
+wheels
 develop-eggs
+*.dll
+*.exe
 .installed.cfg
 lib
 lib64
 __pycache__
 MANIFEST
 
+# PEP 582
+__pypackages__
+
 # Installer logs
 pip-log.txt
+pip-delete-this-directory.txt
 
 # Unit test / coverage reports
+.cache
 .coverage
+.hypothesis
+.nox
+.pytest_cache
 .tox
 nosetests.xml
 
 # Translations
 *.mo
+*.pot
 
 # Mr Developer
 .mr.developer.cfg
@@ -39,15 +56,34 @@ nosetests.xml
 # Testfiles
 *.pdf
 *.tex
+default_filepath.*
+
+# Keys
+*.pem
+gpgkey
+
+# LaTeX
+*.bbg
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.gz
+*.lof
+*.lot
+*.out
+*.toc
 
 # Python 2 distribution files
 python2_source
 
 # Venv
+.env*
 venv*
 .venv*
 
 # Ignore generated doc files
+docs/*.html
 docs/source/examples
 docs/source/pylatex
 docs/source/_static/examples
@@ -55,8 +91,51 @@ docs/source/_static/examples
 docs/gh-pages
 
 coverage.xml
+report.xml
+
+# MacOS
+.DS_Store
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# Runtime data
+pids
+*.pid
+*.pid.lock
+*.seed
+
+# Sonarqube
+.scannerwork
+sonar-*.properties
+sonar-scanner-cli
+
+# Type Checking
+.mypy_cache
+.dmypy.json
+dmypy.json
+.pytype/
 
 # Folders
+.conda
 .idea/
+.ruff_cache/
+.ropeproject/
+.spyderproject/
+.spyproject/
 .virtualenv/
+.vscode/
+
 .coverage.*
